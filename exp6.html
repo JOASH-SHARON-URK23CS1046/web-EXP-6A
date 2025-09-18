@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Payroll Calculator</title>
+    <link rel="stylesheet" href="style6.css">
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Employee Payroll Calculator</h2>
+        <label>Basic Salary:</label>
+        <input type="number" id="basic" placeholder="Enter Basic Salary">
+
+        <label>HRA:</label>
+        <input type="number" id="hra" placeholder="Enter HRA">
+
+        <label>DA:</label>
+        <input type="number" id="da" placeholder="Enter DA">
+
+        <label>Incentive:</label>
+        <input type="number" id="incentive" placeholder="Enter Incentive">
+
+        <button id="calculate">Calculate Salary</button>
+
+        <div class="result">
+            <p><strong>Gross Salary:</strong> <span id="gross">0</span></p>
+            <p><strong>Tax Amount:</strong> <span id="tax">0</span></p>
+            <p><strong>Net Salary:</strong> <span id="net">0</span></p>
+        </div>
+    </div>
+
+    <script src="script6.js"></script>
+</body>
+</html>
